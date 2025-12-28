@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <style>
+    p{
+      display: block;
+      background-color: rgb(87, 2, 46);
+      padding: 8px 0 8px 0 ;
+      color: white;
+      text-align: center;
+    }
+    button{
+      padding:8px 8px 8px 8px ;
+      color: white;
+      background-color: rgb(100, 7, 7);
+    }
+
+    
+  </style>  
+  </head>
+    <body>
+     <h1>Afficher/Masquer le texte </h1>
+      <p id="txt"> Hello Sara</p>
+      
+     <button id="btn" onclick="AffichageParagraphe()"> Masquer</button>
+     
+      <script>
+        function AffichageParagraphe(){
+        let text = document.getElementById('txt');
+        let button = document.getElementById('btn');
+
+       if(text.style.display!=='none'){
+       text.style.display='none';
+        button.innerText = "Afficher";
+           
+      }else{
+       text.style.display='block';
+       button.innerText = "Masquer";
+       
+      }
+    }
+    </script>
+  </body> 
+</html>

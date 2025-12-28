@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<head>
+  <title> Question 3</title>
+  <body>
+    <h1>Formulaire de validation </h1>
+    <input type="text" placeholder="Nom" id="nom">
+    <input type="text" placeholder="Email" id="email">
+    <button style="background-color: rgb(5, 150, 5);" onclick="Valider()"> Soumettre</button>
+    <script>
+function Valider(){
+  let Nom = document.getElementById('nom');
+  let Email = document.getElementById('email');
+  if(Nom.value.trim() === ''|| Email.value.trim() ===''){
+    alert(`Remplit les deux champs`);
+  }else{
+   alert(`C'est valider`); 
+  }
+}
+    </script>
+  </body>
+</head>

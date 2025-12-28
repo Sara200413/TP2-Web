@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Question 4</title>
+    <style>
+      body{
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f5f5f5;
+      }
+      h1{
+        color: #333;
+      }
+      div{
+        margin-bottom: 15px;
+      }
+      input{
+        padding: 10px;
+        font-size: 16px;
+        border: 2px solid #ddd;
+        border-radius: 5px;
+        margin-right: 10px;
+        width: 150px;
+      }
+      button{
+        padding: 10px 20px;
+        font-size: 18px;
+        font-weight: bold;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #4CAF50;
+        color: white;
+        margin-right: 5px;
+      }
+      button:hover{
+        background-color: #45a049;
+      }
+      #result{
+        width: 320px;
+        font-weight: bold;
+        background-color: #e8f5e9;
+      }
+    </style>
+  </head>
+  <body>
+   <h1>Calculateur (1) :</h1>
+   <div>
+    <div> 
+      <input type="number" placeholder="0" id="nbr1">
+      <input type="number" placeholder="0" id="nbr2">
+    </div>
+    <div> 
+     <button onclick="Operation('+')">+</button> 
+     <button onclick="Operation('-')">-</button> 
+     <button onclick="Operation('*')">*</button> 
+     <button onclick="Operation('/')">÷</button> 
+    </div>
+    <input type="text" placeholder="Résultat" id="result" readonly> <!-- Randomly bach l user my9der yktb wla yms7 walu mn case d result -->
+   </div>
+   
+   <script>
+   function Operation(operation){
+  
+    let Nbr1 = document.getElementById('nbr1').value;
+    let Nbr2 = document.getElementById('nbr2').value;
+    
+    // Nconverti l float
+    let num1 = parseFloat(Nbr1);
+    let num2 = parseFloat(Nbr2);
+    
+    if(isNaN(num1) || isNaN(num2)){
+      alert('Remplis les deux champs avec des nombres!');
+      return;
+    }
+    
+    let resultat;
+
+    if(operation === '+'){
+      resultat = num1 + num2;
+    } else if(operation === '-'){
+      resultat = num1 - num2;
+    } else if(operation === '*'){
+      resultat = num1 * num2;
+    } else if(operation === '/'){
+      // Check division par zéro
+      if(num2 === 0){
+        alert('Division par zéro impossible!');
+        return;
+      }
+      resultat = num1 / num2;
+    }
+    document.getElementById('result').value = 
+      `${num1} ${operation} ${num2} = ${resultat}`;
+   }
+   </script>
+  </body>
+</html>

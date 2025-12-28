@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+   <title> HTML & JAVASCRIPT Practice</title>
+    <style>
+      .box{
+        background-color: black;
+        height:100px ;
+        width: 100px;
+        margin-bottom: 12px;
+      }
+      .btn1{
+        background-color: lightpink;
+        padding: 12px 12px 12px 12px;
+        border-radius: 4px;
+        border: none;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 14px;
+
+      }
+      .btn1:hover{
+        background-color: rgb(247, 153, 167);
+        cursor: pointer;
+        padding:8px 8px 8px 8px ;
+      }
+      .PinkBox{
+        background-color: pink; 
+      }
+    </style>
+  </head>
+  <body>
+<h1> Changer de style au clic :</h1>
+<div class="box" id="DIV"> </div>
+
+<button class="btn1"onclick="ChangerCouleurToggle()"> changer la couleur toggel</button>
+<script>
+ 
+  
+function ChangerCouleurToggle(){
+  const div = document.getElementById('DIV')
+  div.classList.toggle('PinkBox');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thème clair/sombre</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        body.light {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        body.dark {
+            background: #1a1a1a;
+            color: #f5f5f5;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: background 0.3s;
+        }
+
+        body.light .container {
+            background: white;
+        }
+
+        body.dark .container {
+            background: #2d2d2d;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        body.light .btn {
+            background: #333;
+            color: white;
+        }
+
+        body.light .btn:hover {
+            background: #555;
+        }
+
+        body.dark .btn {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        body.dark .btn:hover {
+            background: #ddd;
+        }
+    </style>
+</head>
+<body class="light">
+    <div class="container">
+        <h1>Basculer entre Thème Clair et Sombre</h1>
+        <p>Cliquez sur le bouton pour changer de thème</p>
+        <button class="btn" onclick="toggleTheme()">Activer le Thème Sombre</button>
+    </div>
+
+    <script>
+        function toggleTheme() {
+            const body = document.body;
+            const btn = document.querySelector('.btn');
+            
+            if (body.classList.contains('light')) {
+                body.classList.remove('light');
+                body.classList.add('dark');
+                btn.textContent = 'Activer le Thème Clair';
+            } else {
+                body.classList.remove('dark');
+                body.classList.add('light');
+                btn.textContent = 'Activer le Thème Sombre';
+            }
+        }
+    </script>
+</body>
+</html>

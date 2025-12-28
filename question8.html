@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Événements de souris</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f5f5f5;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .box {
+            width: 300px;
+            height: 200px;
+            background: #007bff;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .box:hover {
+            background: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <h1>Passe la souris sur la boîte</h1>
+    
+    <div class="box">Passe ta souris ici !</div>
+</body>
+</html>
